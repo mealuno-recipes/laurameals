@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>laurameals.com</title>
+<style>html,body{margin:0;background:#fff}</style>
+<script id="maria-links" type="application/json">{"southern-fried-cabbage":"https://laurameals.com/southern-fried-cabbage/","creamy-chicken-rice-soup":"https://laurameals.com/creamy-chicken-rice-soup/","olive-garden-salad-recipe":"https://laurameals.com/olive-garden-salad-recipe/","chick-fil-a-mac-and-cheese":"https://laurameals.com/chick-fil-a-mac-and-cheese/","mexican-casserole":"https://laurameals.com/mexican-casserole/","glow-up-pizza-night":"https://laurameals.com/glow-up-pizza-night/","slow-cooker-copycat-olive-garden-chicken-alfredo-pasta":"https://laurameals.com/slow-cooker-copycat-olive-garden-chicken-alfredo-pasta/","garlic-butter-chicken":"https://laurameals.com/garlic-butter-chicken/","creamy-chicken-pot-pie":"https://laurameals.com/creamy-chicken-pot-pie/","easy-chicken-gravy-recipe":"https://laurameals.com/easy-chicken-gravy-recipe/","baked-salmon-with-sweet-chili-sauce":"https://laurameals.com/baked-salmon-with-sweet-chili-sauce/","hawaiian-pineapple-cake":"https://laurameals.com/hawaiian-pineapple-cake/","cheesy-mexican-tater-tot-casserole":"https://laurameals.com/cheesy-mexican-tater-tot-casserole/","miso-glazed-sweet-potato-buddha-bowl":"https://laurameals.com/miso-glazed-sweet-potato-buddha-bowl/","easy-maple-glazed-carrots":"https://laurameals.com/easy-maple-glazed-carrots/","cajun-meatball-stew":"https://laurameals.com/cajun-meatball-stew/","creamy-cheesy-chicken-broccoli-orzo-bake":"https://laurameals.com/creamy-cheesy-chicken-broccoli-orzo-bake/","spicy-salmon-rice-bowls":"https://laurameals.com/spicy-salmon-rice-bowls/","creamy-cajun-chicken-pasta-skillet":"https://laurameals.com/creamy-cajun-chicken-pasta-skillet/","cheater-chicken-pot-pie-casserole":"https://laurameals.com/cheater-chicken-pot-pie-casserole/","low-calorie-cheeseburger-quesadilla":"https://laurameals.com/low-calorie-cheeseburger-quesadilla/","sheet-pan-honey-dijon-chicken-with-veggies":"https://laurameals.com/sheet-pan-honey-dijon-chicken-with-veggies/","greek-inspired-lemon-chicken-orzo-soup":"https://laurameals.com/greek-inspired-lemon-chicken-orzo-soup/","homemade-crunch-wrap-supreme":"https://laurameals.com/homemade-crunch-wrap-supreme/","crockpot-cowboy-beans-with-kielbasa":"https://laurameals.com/crockpot-cowboy-beans-with-kielbasa/","chicken-fajita-rice":"https://laurameals.com/chicken-fajita-rice/","greek-shrimp-mediterranean-bowl":"https://laurameals.com/greek-shrimp-mediterranean-bowl/","crispy-parmesan-crusted-baked-salmon":"https://laurameals.com/crispy-parmesan-crusted-baked-salmon/","spaghetti-aglio-e-olio":"https://laurameals.com/spaghetti-aglio-e-olio/","easy-lemon-chicken-piccata":"https://laurameals.com/easy-lemon-chicken-piccata/","maple-glazed-baked-salmon":"https://laurameals.com/maple-glazed-baked-salmon/","pf-changs-mongolian-beef-copycat":"https://laurameals.com/pf-changs-mongolian-beef-copycat/","crockpot-meatballs-gravy":"https://laurameals.com/crockpot-meatballs-gravy/","mediterranean-chicken-and-orzo-bowl":"https://laurameals.com/mediterranean-chicken-and-orzo-bowl/","dill-pickle-parmesan-chicken":"https://laurameals.com/dill-pickle-parmesan-chicken/","delicious-spinach-and-feta-stuffed-salmon":"https://laurameals.com/delicious-spinach-and-feta-stuffed-salmon/","easy-ground-beef-potato":"https://laurameals.com/easy-ground-beef-potato/","healthy-healing-chicken-soup":"https://laurameals.com/healthy-healing-chicken-soup/","bang-bang-salmon-bowls-with-rice":"https://laurameals.com/bang-bang-salmon-bowls-with-rice/","one-pan-cheeseburger-pie-dinner":"https://laurameals.com/one-pan-cheeseburger-pie-dinner/","roasted-garlic-mashed-butternut-squash":"https://laurameals.com/roasted-garlic-mashed-butternut-squash/","pizza-style-cottage-cheese-bake":"https://laurameals.com/pizza-style-cottage-cheese-bake/","honey-garlic-glazed-salmon":"https://laurameals.com/honey-garlic-glazed-salmon/","philly-cheesesteak-soup":"https://laurameals.com/philly-cheesesteak-soup/","savory-stuffed-spaghetti-squash":"https://laurameals.com/savory-stuffed-spaghetti-squash/","crockpot-mac-cheese":"https://laurameals.com/crockpot-mac-cheese/","gnocchi-chicken-pot-pie":"https://laurameals.com/gnocchi-chicken-pot-pie/","crispy-cheesy-garlic-potatoes":"https://laurameals.com/crispy-cheesy-garlic-potatoes/","creamy-spinach-salmon":"https://laurameals.com/creamy-spinach-salmon/","flavorful-creamy-pepperoncini-chicken-skillet":"https://laurameals.com/flavorful-creamy-pepperoncini-chicken-skillet/"}</script>
+<script>
+(function () {
+  var links = JSON.parse(document.getElementById("maria-links").textContent);
+  var parts = location.search.replace(/^\?/, "").split("&");
+  var slug = "";
+  try { slug = decodeURIComponent(parts.shift() || ""); } catch (e) {}
+  slug = slug.toLowerCase().replace(/\/+$/, "");
+  var to = links[slug];
+  if (!to) { document.title = "Page not found"; document.addEventListener("DOMContentLoaded", function () { document.body.textContent = "Page not found."; }); return; }
+  var extra = parts.filter(Boolean).join("&");
+  if (extra) {
+    var h = to.indexOf("#"), hash = h < 0 ? "" : to.slice(h), u = h < 0 ? to : to.slice(0, h);
+    to = u + (u.indexOf("?") < 0 ? "?" : "&") + extra + hash;
+  }
+  location.replace(to);
+})();
+</script>
+</head>
+<body>
+</body>
+</html>
